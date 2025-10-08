@@ -1,1 +1,7 @@
-// Flows will be imported for their side effects in this file.
+import { config } from 'dotenv';
+config();
+
+import '@/ai/flows/explain-emotion-analysis.ts';
+import '@/ai/flows/analyze-emotions-from-webcam.ts';
+import '@/ai/flows/summarize-emotion-trends.ts';
+import '@/ai/flows/analyze-emotions-from-photo.ts';
